@@ -1,0 +1,6 @@
+{
+  "admin.app.catalog-ai": {
+    "component": "CatalogAI",
+    "path": "/admin/app/catalog-ai"
+  }
+}

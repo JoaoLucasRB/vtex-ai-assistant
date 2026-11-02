@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "disable_existing_loggers": false,
+  "formatters": {"safe": {"()": "catalog_ai.diagnostics.SafeFormatter"}},
+  "handlers": {
+    "json": {"class": "logging.StreamHandler", "formatter": "safe", "stream": "ext://sys.stderr"},
+    "null": {"class": "logging.NullHandler"}
+  },
+  "root": {"level": "INFO", "handlers": ["json"]},
+  "loggers": {
+    "uvicorn": {"handlers": ["json"], "propagate": false},
+    "uvicorn.error": {"handlers": ["json"], "propagate": false},
+    "uvicorn.access": {"handlers": ["null"], "propagate": false}
+  }
+}

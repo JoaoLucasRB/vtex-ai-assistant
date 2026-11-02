@@ -1,0 +1,45 @@
+schema {
+  query: Query
+  mutation: Mutation
+  subscription: Progress
+}
+
+"""Date with time (isoformat)"""
+scalar DateTime
+
+"""
+The `JSON` scalar type represents JSON values as specified by [ECMA-404](https://ecma-international.org/wp-content/uploads/ECMA-404_2nd_edition_december_2017.pdf).
+"""
+scalar JSON @specifiedBy(url: "https://ecma-international.org/wp-content/uploads/ECMA-404_2nd_edition_december_2017.pdf")
+
+type Mutation {
+  configureCollection(productIds: [String!]!, enabled: Boolean!, parameters: JSON = null): JSON!
+  startAudit(productIds: [String!]!, idempotencyKey: String!, analyses: [String!] = null, parameters: JSON = null): JSON!
+  cancelAudit(id: String!): JSON!
+  review(auditId: String!, findingId: String!, decision: String!, adjusted: String = null): JSON!
+  exportAudit(id: String!, format: String!): String!
+  saveProfile(profile: JSON!): JSON!
+  sendMessage(message: String!, clientMessageId: String = null): JSON!
+  saveSettings(settings: JSON!): JSON!
+  deleteAccount(confirmedAccount: String!): JSON!
+  previewWrite(auditId: String!, findingId: String!): JSON!
+  applyWrite(id: String!, confirmedValue: String!): JSON!
+}
+
+type Progress {
+  auditProgress(id: String!): JSON!
+}
+
+type Query {
+  collectionSchedule: JSON!
+  analysisAvailability: JSON!
+  diagnosticEvents(auditId: String = null, productId: String = null, since: DateTime = null, until: DateTime = null, severity: String = null, errorCode: String = null, after: String = null, first: Int! = 50): JSON!
+  session: JSON!
+  product(id: String!): JSON!
+  audits(after: String = null, first: Int! = 20, summaryOnly: Boolean! = false): JSON!
+  audit(id: String!): JSON!
+  configuration: JSON!
+  categories: JSON!
+  reviews(auditId: String!): JSON!
+  conversations: JSON!
+}

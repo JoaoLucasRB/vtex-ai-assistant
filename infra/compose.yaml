@@ -1,0 +1,99 @@
+name: vtex-catalog-ai
+x-backend: &backend
+  build:
+    context: ../services/backend
+  restart: unless-stopped
+  logging: &log-rotation
+    driver: local
+    options:
+      max-size: "10m"
+      max-file: "5"
+x-runtime: &runtime
+  PUBLIC_URL: ${PUBLIC_URL}
+  CORS_ORIGINS: ${CORS_ORIGINS}
+  BRIDGE_SECRET: ${BRIDGE_SECRET}
+  CREDENTIAL_KEY: ${CREDENTIAL_KEY}
+  VTEX_CREDENTIALS_JSON: ${VTEX_CREDENTIALS_JSON:-{}}
+  WRITE_ENABLED: ${WRITE_ENABLED:-false}
+services:
+  postgres:
+    logging: *log-rotation
+    image: postgres:16.10-alpine
+    environment:
+      POSTGRES_USER: catalog_owner
+      POSTGRES_DB: catalog_ai
+      POSTGRES_PASSWORD: ${OWNER_DB_PASSWORD:?Run scripts/setup.py}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/setup.py}
+      WORKER_DB_PASSWORD: ${WORKER_DB_PASSWORD:?Run scripts/setup.py}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./postgres-init.sh:/docker-entrypoint-initdb.d/01-roles.sh:ro
+    ports: ["127.0.0.1:5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U catalog_owner -d catalog_ai"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  migrate:
+    <<: *backend
+    restart: "no"
+    environment:
+      MIGRATION_DATABASE_URL: postgresql+psycopg://catalog_owner:${OWNER_DB_PASSWORD}@postgres:5432/catalog_ai
+    command: ["sh", "-c", "alembic upgrade head && python -m catalog_ai.bootstrap"]
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    <<: *backend
+    environment:
+      <<: *runtime
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      GROQ_MODEL: ${GROQ_MODEL}
+      GROQ_VISION_MODEL: ${GROQ_VISION_MODEL:-}
+      DATABASE_URL: postgresql+psycopg://catalog_app:${APP_DB_PASSWORD}@postgres:5432/catalog_ai
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  worker:
+    <<: *backend
+    init: true
+    security_opt: ["seccomp=./chromium-seccomp.json"]
+    shm_size: 256m
+    mem_limit: 2g
+    pids_limit: 256
+    tmpfs: ["/tmp:size=512m,mode=1777"]
+    environment:
+      <<: *runtime
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      GROQ_MODEL: ${GROQ_MODEL}
+      GROQ_VISION_MODEL: ${GROQ_VISION_MODEL:-}
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY}
+      DATABASE_URL: postgresql+psycopg://catalog_worker:${WORKER_DB_PASSWORD}@postgres:5432/catalog_ai
+    command: ["python", "-m", "catalog_ai.worker"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  maintenance:
+    <<: *backend
+    environment:
+      BACKUP_KEY: ${BACKUP_KEY}
+      MIGRATION_DATABASE_URL: postgresql://catalog_owner:${OWNER_DB_PASSWORD}@postgres:5432/catalog_ai
+    command: ["python", "-m", "catalog_ai.maintenance"]
+    volumes: ["../backups:/backups"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  tunnel:
+    logging: *log-rotation
+    image: cloudflare/cloudflared:2026.10.0
+    profiles: ["tunnel"]
+    command: ["tunnel", "--no-autoupdate", "--url", "http://api:8000"]
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  postgres_data:
+

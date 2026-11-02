@@ -1,0 +1,593 @@
+.cai-account-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.cai-account-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.cai-account-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1rem 3rem 1rem 1rem;
+  text-align: left;
+  border: 1px solid #cbdcd8;
+  border-radius: 14px;
+  background: white;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+.cai-account-item {
+  position: relative;
+}
+.cai-account-item > .cai-delete-account {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+}
+.cai-delete-account {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #8f3535;
+  cursor: pointer;
+}
+.cai-delete-account:hover {
+  background: #fcebe7;
+}
+.cai-delete-account:focus-visible {
+  outline: 3px solid #087e73;
+  outline-offset: 2px;
+}
+.cai-delete-account:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.cai-agent-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.cai-account-row:hover {
+  background: #edf6f3;
+}
+.cai-account-row:focus-visible {
+  outline: 3px solid #087e73;
+  outline-offset: 3px;
+}
+.cai-account-row:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.cai-account-status {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: #5c6663;
+}
+.cai-account-status.is-connected {
+  color: #18743b;
+}
+.cai-status-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+.cai-account-chevron {
+  font-size: 1.75rem;
+}
+.cai-success {
+  color: #18743b;
+  padding: 0.75rem;
+  background: #eaf6ed;
+  border-radius: 10px;
+}
+/* Extension-only Smollan theme. Shared Admin styles remain unchanged. */
+body {
+  margin: 0;
+}
+.cai-extension.cai-app {
+  --ink: #002736;
+  --muted: #526a7c;
+  --line: #d7e2eb;
+  --accent: #003366;
+  background: #f4f7fa;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-wrap: anywhere;
+}
+.cai-extension > h1 {
+  font-size: 30px;
+  margin: 28px 0 32px;
+  max-width: 390px;
+}
+.cai-brandbar,
+.cai-brand,
+.cai-accounts-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.cai-brand {
+  justify-content: flex-start;
+  gap: 9px;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.cai-brand img {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+.cai-brand > span:last-child {
+  line-height: 1;
+  transform: translateY(-1px);
+}
+.cai-brand > span:first-of-type {
+  color: #a3b5c5;
+  font-weight: 400;
+}
+.cai-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border: 1px solid #c9d9e6;
+  border-radius: 50%;
+  background: transparent;
+  color: #003366;
+  font: 600 18px system-ui;
+  cursor: pointer;
+}
+.cai-icon-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.cai-help-button {
+  border: 1px solid #d7e2eb;
+  background: #fff;
+  box-shadow: 0 2px 6px #00273612;
+}
+.cai-reload-button {
+  border: 1px solid #d7e2eb;
+  background: #fff;
+  box-shadow: 0 2px 6px #00273612;
+}
+.cai-reload-button img {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+.cai-help-button img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+.cai-accounts-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.cai-count {
+  font-size: 11px;
+  background: #e4edf5;
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+.cai-extension .cai-button {
+  border-color: #c5d5e3;
+  color: #003366;
+  border-radius: 9px;
+}
+.cai-extension .cai-button:hover,
+.cai-extension .cai-audit-row:hover,
+.cai-extension .cai-account-row:hover {
+  background: #edf3f9;
+}
+.cai-extension .cai-add-account {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #003366;
+  color: white;
+  padding: 12px;
+  font-weight: 600;
+}
+.cai-extension .cai-add-account:hover {
+  background: #002736;
+}
+.cai-extension :is(button, input, textarea, a, .cai-finding):focus-visible {
+  outline: 3px solid #407eb5;
+  outline-offset: 3px;
+}
+.cai-extension :is(input, textarea) {
+  border-color: #c5d5e3;
+  min-width: 0;
+}
+.cai-extension a {
+  color: #003366;
+}
+.cai-extension .cai-message,
+.cai-extension .cai-proposal {
+  background: #edf3f9;
+}
+.cai-extension blockquote {
+  background: #f4f7fa;
+  border-left-color: #c5d5e3;
+}
+.cai-extension progress {
+  accent-color: #003366;
+}
+.cai-extension .cai-job.selected {
+  background: #edf3f9;
+}
+.cai-extension .cai-card {
+  border-radius: 16px;
+}
+.cai-account-list {
+  margin: 20px 0;
+  gap: 14px;
+}
+.cai-extension .cai-account-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 18px;
+  padding: 20px;
+  border-color: #d0deea;
+  border-radius: 16px;
+  gap: 16px 8px;
+}
+.cai-account-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding-right: 40px;
+}
+.cai-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  background: #eaf1f8;
+  color: #003366;
+  border-radius: 10px;
+  font-size: 19px;
+  font-weight: 600;
+}
+.cai-account-name {
+  min-width: 0;
+}
+.cai-account-name strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.cai-account-actions {
+  position: absolute;
+  z-index: 2;
+  right: 43px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.cai-account-actions:focus-within {
+  z-index: 3;
+}
+.cai-account-actions-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+.cai-account-actions-trigger:hover {
+  background: #e4edf5;
+}
+.cai-account-actions-trigger:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.cai-account-menu {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 150px;
+  padding: 5px;
+  background: white;
+  border: 1px solid #d7e2eb;
+  border-radius: 9px;
+  box-shadow: 0 5px 18px #00273620;
+}
+.cai-account-menu button {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 5px;
+  text-align: left;
+  font: inherit;
+  color: #a53030;
+  background: white;
+  cursor: pointer;
+}
+.cai-account-menu button:hover {
+  background: #fce8e8;
+}
+.cai-empty-state {
+  text-align: center;
+  padding: 38px 15px;
+  margin-top: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.cai-empty-state h3 {
+  margin: 0 0 6px;
+}
+.cai-empty-state p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+.cai-connection p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cai-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #d7e2eb;
+  border-top-color: #003366;
+  border-radius: 50%;
+  flex-shrink: 0;
+  animation: cai-spin 1s linear infinite;
+}
+.cai-spinning {
+  display: inline-block;
+  animation: cai-spin 1s linear infinite;
+}
+@keyframes cai-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.cai-panel-footer {
+  margin-top: auto;
+  padding-top: 36px;
+  text-align: center;
+  color: #526a7c;
+  font-size: 12px;
+}
+.cai-footer-art {
+  width: 220px;
+  max-width: 100%;
+  height: 64px;
+  color: #b5cadc;
+}
+.cai-footer-art circle {
+  fill: #f4f7fa;
+}
+.cai-secure {
+  border-top: 1px solid #d7e2eb;
+  padding-top: 16px;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 11px;
+}
+.cai-help {
+  margin-top: 16px;
+}
+.cai-help h2 {
+  margin-top: 16px;
+}
+.cai-help ol {
+  padding-left: 20px;
+}
+.cai-help li + li {
+  margin-top: 10px;
+}
+@media (max-width: 350px) {
+  .cai-extension.cai-app {
+    padding: 20px 14px;
+  }
+  .cai-brand {
+    gap: 6px;
+    font-size: 15px;
+  }
+  .cai-brand img {
+    width: 85px;
+  }
+  .cai-extension > h1 {
+    font-size: 28px;
+  }
+}
+@media (max-height: 650px) {
+  .cai-panel-footer {
+    padding-top: 20px;
+  }
+  .cai-footer-art {
+    height: 38px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cai-spinner,
+  .cai-spinning {
+    animation: none;
+  }
+}
+.cai-extension #connect-account form {
+  flex-direction: column;
+  align-items: stretch;
+}
+.cai-extension #connect-account label {
+  width: 100%;
+}
+.cai-extension .cai-notification {
+  --notice-color: #18743b;
+  --notice-soft: #eaf6ed;
+  --notice-line: #bcdcc6;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 12px;
+  margin: 0 0 20px;
+  background: white;
+  border: 1px solid var(--notice-line);
+  border-left: 3px solid var(--notice-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px #00273608;
+}
+.cai-extension .cai-notification--warning {
+  --notice-color: #80591b;
+  --notice-soft: #fff3cd;
+  --notice-line: #e8d391;
+}
+.cai-extension .cai-notification--error {
+  --notice-color: #a53030;
+  --notice-soft: #fce8e8;
+  --notice-line: #edbcbc;
+}
+.cai-notification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border-radius: 50%;
+  background: var(--notice-soft);
+}
+.cai-notification-icon > span {
+  width: 18px;
+  height: 18px;
+  background: var(--notice-color);
+  mask: url("/notification-alert.svg") center / contain no-repeat;
+}
+.cai-notification--success .cai-notification-icon > span {
+  mask-image: url("/notification-success.svg");
+}
+.cai-notification-copy {
+  flex: 1;
+  min-width: 0;
+}
+.cai-notification-copy strong {
+  display: block;
+  color: #002736;
+  font-size: 14px;
+}
+.cai-notification-copy p {
+  margin: 4px 0 0;
+  color: #526a7c;
+  font-size: 12px;
+}
+.cai-notification-close {
+  background: transparent;
+  border: 0;
+  color: #526a7c;
+  font: 24px/1 system-ui;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.cai-notification-close:hover {
+  background: var(--notice-soft);
+}
+
+/* Keep motion scoped to the extension; disabled controls stay still. */
+.cai-disclosure {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 220ms ease,
+    opacity 180ms ease;
+}
+.cai-disclosure.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.cai-disclosure-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.cai-disclosure:not(.is-open) {
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cai-disclosure {
+    transition: none;
+  }
+}
+.cai-extension button {
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease,
+    opacity 160ms ease,
+    transform 120ms ease;
+}
+.cai-extension button:not(:disabled):hover {
+  box-shadow: 0 2px 7px #00273614;
+}
+.cai-extension button:not(:disabled):focus-visible {
+  box-shadow: 0 0 0 4px #407eb51a;
+}
+.cai-extension button:not(:disabled):active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+.cai-extension :is(.cai-help-button, .cai-reload-button):not(:disabled):hover {
+  background: #edf3f9;
+  border-color: #9fbcd5;
+  box-shadow: 0 3px 9px #00273620;
+  transform: translateY(-1px);
+}
+.cai-extension :is(.cai-help-button, .cai-reload-button):not(:disabled):active {
+  background: #e4edf5;
+  transform: translateY(0);
+  box-shadow: 0 1px 3px #00273612;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cai-extension button {
+    transition: none;
+  }
+  .cai-extension button:not(:disabled):is(:hover, :active) {
+    transform: none;
+  }
+}

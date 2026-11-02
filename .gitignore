@@ -1,0 +1,50 @@
+# Local secrets (keep the documented template)
+.env
+.env.*
+!.env.example
+
+# Dependencies and local tooling
+.venv/
+venv/
+.tools/
+node_modules/
+.pnpm-store/
+
+# Build output and caches
+dist/
+build/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local data and encrypted database backups
+backups/
+*.dump
+*.dump.fernet
+*.sqlite
+*.sqlite3
+
+# VTEX build artifacts
+.vtex/
+apps/vtex-admin/react/vendor/
+apps/vtex-admin/react/styles.generated.css
+
+# Test reports and coverage
+playwright-report/
+blob-report/
+test-results/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Local logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

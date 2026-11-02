@@ -1,0 +1,317 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.cai-app {
+  --ink: #172b2b;
+  --muted: #607474;
+  --line: #d9e4e1;
+  --accent: #087e73;
+  color: var(--ink);
+  font:
+    15px/1.55 system-ui,
+    sans-serif;
+  background: #f3f6f3;
+  min-height: 100vh;
+  padding: 32px;
+  box-sizing: border-box;
+}
+.cai-app * {
+  box-sizing: border-box;
+}
+.cai-app h1 {
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  font-weight: 650;
+  margin: 10px 0;
+}
+.cai-app h2 {
+  font-size: 19px;
+  font-weight: 650;
+  margin: 0 0 18px;
+}
+.cai-app h3 {
+  font-size: 16px;
+  font-weight: 650;
+}
+.cai-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 12px 0 28px;
+}
+.cai-eyebrow {
+  color: #087e73;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 750;
+}
+.cai-account {
+  align-self: flex-start;
+  background: #dcece6;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.cai-app nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.cai-button {
+  font: inherit;
+  background: white;
+  border: 1px solid #bdceca;
+  border-radius: 7px;
+  padding: 8px 13px;
+  color: #154a43;
+  cursor: pointer;
+}
+.cai-button:hover,
+.cai-button[aria-pressed="true"] {
+  background: #e4f0eb;
+}
+.cai-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.cai-button:focus-visible,
+.cai-app input:focus-visible {
+  outline: 3px solid #2b9c8f;
+  outline-offset: 2px;
+}
+.cai-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.cai-app form {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.cai-app label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  font-weight: 550;
+}
+.cai-app input,
+.cai-app textarea {
+  font: inherit;
+  border: 1px solid #bdceca;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+  background: #fff;
+  color: var(--ink);
+}
+.cai-grid {
+  display: grid;
+  grid-template-columns: 265px minmax(0, 1fr);
+  gap: 20px;
+}
+.cai-muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+.cai-job {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 6px;
+  background: white;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  text-align: left;
+  gap: 8px;
+}
+.cai-job.selected {
+  background: #edf6f0;
+}
+.cai-job progress {
+  width: 100%;
+  height: 5px;
+  accent-color: #087e73;
+}
+.cai-status,
+.cai-severity {
+  font-size: 12px;
+  border-radius: 15px;
+  background: #e8efed;
+  padding: 4px 9px;
+}
+.cai-status.completed {
+  background: #dbf0df;
+  color: #226334;
+}
+.cai-status.failed,
+.cai-severity.alta {
+  background: #fce3dd;
+  color: #923b25;
+}
+.cai-status.partial,
+.cai-severity.media {
+  background: #fff0d2;
+  color: #80591b;
+}
+.cai-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.cai-finding {
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.cai-app blockquote {
+  margin: 12px 0;
+  border-left: 3px solid #c9d9d2;
+  padding: 10px 14px;
+  background: #f6f8f6;
+  font-size: 13px;
+}
+.cai-app pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 300px;
+  overflow: auto;
+  font:
+    13px/1.6 ui-monospace,
+    monospace;
+}
+.cai-proposal {
+  background: #edf6ef;
+  padding: 12px;
+  border-radius: 6px;
+}
+.cai-warning {
+  background: #fff5df;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+.cai-error {
+  background: #fce6e0;
+  padding: 12px;
+  border-radius: 6px;
+}
+.cai-message {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f0f5f2;
+}
+.cai-chat--compact {
+  height: 400px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+.cai-chat--compact > h2,
+.cai-chat--compact > p,
+.cai-chat--compact > form {
+  flex: 0 0 auto;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.cai-chat--compact > .cai-chat-messages {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.cai-chat--compact > form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+.cai-chat--compact > form label {
+  flex: 1;
+  min-width: 0;
+}
+.cai-chat--compact > form input {
+  width: 100%;
+  box-sizing: border-box;
+}
+.cai-audit-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cai-audit-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.cai-audit-row:hover {
+  background: #edf6f3;
+}
+.cai-audit-row:focus-visible {
+  outline: 2px solid #087e73;
+  outline-offset: 2px;
+}
+.cai-audit-meta {
+  display: block;
+  margin: 6px 0;
+  font-size: 13px;
+}
+.cai-audit-id {
+  overflow-wrap: anywhere;
+  font-family: monospace;
+}
+.cai-audit-results textarea {
+  width: 100%;
+  min-height: 90px;
+  box-sizing: border-box;
+  font: inherit;
+}
+.cai-finding:focus {
+  outline: 2px solid #087e73;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .cai-app {
+    padding: 16px;
+  }
+  .cai-grid {
+    grid-template-columns: 1fr;
+  }
+  .cai-header {
+    display: block;
+  }
+  .cai-header h1 {
+    font-size: 26px;
+  }
+  .cai-card {
+    padding: 16px;
+  }
+  .cai-account {
+    display: inline-block;
+    margin-top: 10px;
+  }
+}

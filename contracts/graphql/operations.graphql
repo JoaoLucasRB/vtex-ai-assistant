@@ -1,0 +1,19 @@
+query Session { session }
+query Audits($after: String, $first: Int! = 20) { audits(after: $after, first: $first) }
+query AuditHistory($after: String) { audits(after: $after, first: 20, summaryOnly: true) }
+query Audit($id: String!) { audit(id: $id) }
+query Product($id: String!) { product(id: $id) }
+query Configuration { configuration }
+query Categories { categories }
+query Reviews($auditId: String!) { reviews(auditId: $auditId) }
+query Conversations { conversations }
+mutation StartAudit($productIds: [String!]!, $idempotencyKey: String!) { startAudit(productIds: $productIds, idempotencyKey: $idempotencyKey) }
+mutation CancelAudit($id: String!) { cancelAudit(id: $id) }
+mutation Review($auditId: String!, $findingId: String!, $decision: String!, $adjusted: String) { review(auditId: $auditId, findingId: $findingId, decision: $decision, adjusted: $adjusted) }
+mutation ExportAudit($id: String!, $format: String!) { exportAudit(id: $id, format: $format) }
+mutation SendMessage($message: String!, $clientMessageId: String) { sendMessage(message: $message, clientMessageId: $clientMessageId) }
+mutation SaveProfile($profile: JSON!) { saveProfile(profile: $profile) }
+mutation SaveSettings($settings: JSON!) { saveSettings(settings: $settings) }
+mutation PreviewWrite($auditId: String!, $findingId: String!) { previewWrite(auditId: $auditId, findingId: $findingId) }
+mutation ApplyWrite($id: String!, $confirmedValue: String!) { applyWrite(id: $id, confirmedValue: $confirmedValue) }
+subscription AuditProgress($id: String!) { auditProgress(id: $id) }

@@ -1,0 +1,11 @@
+{
+  "section": "products",
+  "titleId": "admin/catalog-ai.title",
+  "subSection": "catalog-ai",
+  "subSectionItems": [
+    {
+      "labelId": "admin/catalog-ai.title",
+      "path": "/admin/app/catalog-ai"
+    }
+  ]
+}

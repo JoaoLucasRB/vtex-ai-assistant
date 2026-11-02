@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "VTEX Audit AI",
+  "version": "0.1.0",
+  "description": "Auditor de catálogo com evidências e revisão humana.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "https://*.myvtex.com/*"
+  ],
+  "host_permissions": [],
+  "action": {
+    "default_title": "Abrir VTEX Audit AI"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "optional_permissions": [
+    "cookies"
+  ]
+}

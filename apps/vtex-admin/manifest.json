@@ -1,0 +1,44 @@
+{
+  "vendor": "hibrido",
+  "name": "catalog-ai",
+  "version": "0.1.0",
+  "title": "Catalog AI",
+  "description": "Auditor de catálogo com revisão humana",
+  "builders": {
+    "admin": "0.x",
+    "react": "3.x",
+    "node": "7.x",
+    "messages": "1.x"
+  },
+  "policies": [
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "portal.vtexcommercestable.com.br",
+        "path": "/api/vtexid/credential/validate"
+      }
+    },
+    {
+      "name": "outbound-access",
+      "attrs": {
+        "host": "barbie-luck-consult-watched.trycloudflare.com",
+        "path": "*"
+      }
+    }
+  ],
+  "settingsSchema": {
+    "title": "Conexão local",
+    "type": "object",
+    "properties": {
+      "backendUrl": {
+        "type": "string",
+        "title": "URL HTTPS do backend"
+      },
+      "bridgeSecret": {
+        "type": "string",
+        "title": "Segredo da ponte (somente servidor)"
+      }
+    }
+  },
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}

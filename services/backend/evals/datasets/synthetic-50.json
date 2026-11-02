@@ -1,0 +1,1076 @@
+{
+  "human_reviewed": false,
+  "purpose": "Synthetic deterministic regression fixtures, not pilot evidence",
+  "items": [
+    {
+      "product": {
+        "id": "1",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-1",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "2",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-2",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "3",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "4",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-4",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-3",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "5",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-5",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "6",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-6",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "7",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-7",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "8",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "9",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-9",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-8",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "10",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-10",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "11",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-11",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "12",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-12",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "13",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "14",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-14",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-13",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "15",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-15",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "16",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-16",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "17",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-17",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "18",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "19",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-19",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-18",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "20",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-20",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "21",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-21",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "22",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-22",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "23",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "24",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-24",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-23",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "25",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-25",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "26",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-26",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "27",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-27",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "28",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "29",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-29",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-28",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "30",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-30",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "31",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-31",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "32",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-32",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "33",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "34",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-34",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-33",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "35",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-35",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "36",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-36",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "37",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-37",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "38",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "39",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-39",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-38",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "40",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-40",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "41",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-41",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "42",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-42",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "43",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "44",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-44",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-43",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "45",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-45",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    },
+    {
+      "product": {
+        "id": "46",
+        "name": "Suco de uva 500 ml",
+        "description": "<p>&nbsp;</p>",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-46",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "description",
+          "area": "completude"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "47",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-47",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "seo_title",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "48",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "SLUG INVÁLIDO",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": [
+        {
+          "field": "slug",
+          "area": "seo"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "49",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-49",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": [
+          {
+            "id": "sku-48",
+            "gtins": [
+              "123"
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "field": "gtin",
+          "area": "especificacoes"
+        }
+      ]
+    },
+    {
+      "product": {
+        "id": "50",
+        "name": "Suco de uva 500 ml",
+        "description": "Suco de uva em embalagem de 500 ml.",
+        "category_id": "demo-volume",
+        "seo_title": "Suco de uva 500 ml",
+        "meta_description": "Suco de uva em embalagem de 500 ml.",
+        "slug": "suco-de-uva-50",
+        "specifications": {
+          "volume": "500 ml"
+        },
+        "skus": []
+      },
+      "labels": []
+    }
+  ]
+}

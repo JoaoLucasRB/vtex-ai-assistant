@@ -1,0 +1,1 @@
+Logo provenance: smollan-logo.svg is the official inline wordmark from the header of https://smollan.com/, retrieved 2026-10-31. Only currentColor was resolved to the extension ink (#002736) for standalone SVG rendering. No remote requests occur at runtime.

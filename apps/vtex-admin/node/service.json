@@ -1,0 +1,14 @@
+{
+  "memory": 256,
+  "ttl": 10,
+  "timeout": 30,
+  "minReplicas": 1,
+  "maxReplicas": 1,
+  "workers": 1,
+  "routes": {
+    "session": {
+      "path": "/_v/catalog-ai/session",
+      "public": true
+    }
+  }
+}

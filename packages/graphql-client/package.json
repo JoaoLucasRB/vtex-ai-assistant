@@ -1,0 +1,19 @@
+{
+  "name": "@catalog/graphql-client",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@apollo/client": "^3.13.0",
+    "graphql": "^16.11.0"
+  },
+  "devDependencies": {
+    "@apollo/client": "^3.13.0",
+    "graphql": "^16.11.0"
+  }
+}

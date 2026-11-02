@@ -1,0 +1,5 @@
+**/node_modules/**
+**/dist/**
+**/vendor/**
+**/generated/**
+pnpm-lock.yaml
